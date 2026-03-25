@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>King Barber</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+    }
+
+    header {
+      position: relative;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.95)), url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+    }
+
+    /* Coroa sutil no fundo */
+    header::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 350px;
+      height: 350px;
+      background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Heraldic_royal_crown_gold.svg/512px-Heraldic_royal_crown_gold.svg.png') no-repeat center;
+      background-size: contain;
+      opacity: 0.06;
+      pointer-events: none;
+    }
+
+    header h1 {
+      font-size: 3.8rem;
+      color: gold;
+      font-family: 'Cinzel', serif;
+      letter-spacing: 5px;
+      text-shadow: 0 0 15px rgba(255,215,0,0.6);
+      z-index: 1;
+    }
+
+    header p {
+      margin-top: 10px;
+      opacity: 0.85;
+      z-index: 1;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 14px 30px;
+      background: gold;
+      color: black;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      z-index: 1;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px gold;
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      font-family: 'Cinzel', serif;
+      color: gold;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      border: 1px solid rgba(255,215,0,0.2);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: gold;
+      box-shadow: 0 10px 25px rgba(255,215,0,0.1);
+    }
+
+    .products img, .barber img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .barber {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .barber-text p {
+      opacity: 0.85;
+      line-height: 1.6;
+    }
+
+    .barber li {
+      margin-bottom: 10px;
+    }
+
+    .cta {
+      text-align: center;
+      background: #111;
+      padding: 60px 20px;
+      border-top: 1px solid rgba(255,215,0,0.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      opacity: 0.6;
+    }
+
+    @media(max-width: 768px) {
+      .barber {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>King Barber</h1>
+  <p>Mais que um corte. Uma experiência.</p>
+  <a href="#contato" class="btn">Hype Imports</a>
+</header>
+
+<section>
+  <h2>Serviços</h2>
+  <div class="cards">
+    <div class="card">Corte Tradicional<br><strong>R$ 35,00</strong></div>
+    <div class="card">Barba Completa<br><strong>R$ 30,00</strong></div>
+    <div class="card">Combo Premium<br><strong>R$ 70,00</strong></div>
+  </div>
+</section>
+
+<section>
+  <h2>O Barbeiro</h2>
+  <div class="barber">
+    <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80" alt="Barbeiro">
+    <div class="barber-text">
+      <h3>Vinicius Eduardo</h3>
+      <p>Especialista em cortes modernos e clássicos, com foco em estilo e precisão.</p>
+      <p><strong>+5 anos elevando a autoestima dos clientes.</strong></p>
+      <ul>
+        <li>🏆 Certificação Profissional</li>
+        <li>🏆 Especialista em Fade</li>
+        <li>🏆 Técnicas Modernas</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Agendamento</h2>
+  <div class="cards">
+    <div class="card">09:00 - Disponível</div>
+    <div class="card">10:00 - Ocupado</div>
+    <div class="card">11:00 - Disponível</div>
+  </div>
+</section>
+
+<section>
+  <h2>Produtos</h2>
+  <div class="cards products" id="produtos"></div>
+</section>
+
+<section id="contato" class="cta">
+  <h2>Fique de olho nas novidades!</h2>
+  <p>Clique abaixo e fale direto no WhatsApp</p>
+  <a href="#" class="btn">Hype Imports</a>
+</section>
+
+<footer>
+  <p>© 2026 King Barber</p>
+</footer>
+
+<script>
+  const produtos = [
+    {
+      nome: "Pomada Modeladora",
+      preco: "R$ 30",
+      imagem: "https://imgs.search.brave.com/3D9d6cUFTqD_dJ5XwoJnxKJ-JVo90dW6oLAOLhDw1s4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9odHRw/Mi5tbHN0YXRpYy5j/b20vRF9RX05QXzJY/Xzk1NzYyNy1NTEI5/MzIxMzM1NTM5MV8w/OTIwMjUtRS53ZWJw"
+    },
+    {
+      nome: "Óleo de Barba",
+      preco: "R$ 25",
+      imagem: "https://imgs.search.brave.com/NTGJdzgdaKZd7KJFAu_oCGL7h5jyFdVd6pRhjVwTma8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/YnIubXktYmVzdC5j/b20vcHJvZHVjdF9p/bWFnZXMvOGZjMTVh/Y2JjYTMxZDQ1OGFm/OGI1MjBhZjRkZDli/NmIuanBnP2l4bGli/PXJhaWxzLTQuMy4x/JnE9NzAmbG9zc2xl/c3M9MCZ3PTgwMCZo/PTgwMCZmaXQ9Y2xp/cCZzPTlkNGY4MjY0/YzIzNzkzMmVmOWQ3/YjA5N2VkNTk4MTI3"
+    }
+  ];
+
+  const container = document.getElementById("produtos");
+
+  produtos.forEach(p => {
+    const div = document.createElement("div");
+    div.classList.add("card");
+
+    div.innerHTML = `
+      <img src="${p.imagem}" alt="${p.nome}">
+      <h3>${p.nome}</h3>
+      <p>${p.preco}</p>
+    `;
+
+    container.appendChild(div);
+  });
+</script>
+
+</body>
+</html>
